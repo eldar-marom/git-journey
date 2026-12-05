@@ -1,0 +1,7 @@
+one.txt open/increase
+if(fullRec=/ 3.5)
+	{
+	 int; enVar = 3
+	 enVar*3.4 
+	 fullRec  : enVar
+	}
